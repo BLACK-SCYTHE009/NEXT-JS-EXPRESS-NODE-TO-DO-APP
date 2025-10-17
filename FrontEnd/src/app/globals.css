@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+@import "tailwindcss";
+body{
+    font-family: "Roboto Mono", monospace;
+ background-color: #FCF9EA;
+}
+.text{
+  font-size: large;
+}
+.dash{
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto;
+  
+
+}
+.g{
+  background-color: #FFBDBD;
+}
+.tk{
+  transition: 0.3s;
+}
+.tk:hover{
+  box-shadow: 0 0 5px 12px #FFA4A4,
+  0 0 5px 16px #FFA4A4;
+  background-color: #F5D3C4;
+
+}
+.l{
+  padding: 10px 30px;
+  border-radius: 69px;
+}
+.xoi{
+  text-align: start;
+  background: #FFBDBD;
+  color: black;
+}
